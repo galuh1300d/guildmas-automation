@@ -1,0 +1,46 @@
+name: Nightly Naughty-or-Nice TODO Check
+
+# Automation #1 in the Guildmas chain (Stop D).
+# Trigger: schedule (nightly) or manual dispatch.
+# Does: scans the repo for TODO/FIXME markers, writes the festive
+#       naughty-or-nice list, commits it back. Its completion triggers
+#       the Morning Digest workflow (workflow_run).
+
+on:
+  schedule:
+    - cron: "17 2 * * *" # nightly 02:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nightly-todo-check
+  cancel-in-progress: false
+
+jobs:
+  sweep:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Run the TODO sweep
+        run: python3 scripts/todo_scan.py
+
+      - name: Commit the naughty-or-nice list
+        run: |
+          git config user.name "guildmas-automation[bot]"
+          git config user.email "guildmas-automation[bot]@users.noreply.github.com"
+          git add reports/naughty-nice.md
+          if git diff --cached --quiet; then
+            echo "No changes to the list."
+          else
+            git commit -m "🎅 Nightly naughty-or-nice TODO check"
+            git push
+          fi
+
+      - name: Upload the list as an artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: naughty-nice-list
+          path: reports/naughty-nice.md
