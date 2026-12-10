@@ -1,9 +1,17 @@
 # 🎅 Naughty-or-Nice TODO Check — 2026-12-10
 
-<!-- naughty: 5 nice: 2 files: 2 -->
-Scanned **2** files · **5 naughty** · **2 nice**
+<!-- naughty: 13 nice: 2 files: 5 -->
+Scanned **5** files · **13 naughty** · **2 nice**
 
 ## 😈 Naughty list (open items)
+- `.github/workflows/morning-digest.yml:5` **TODO** — Check" completes (workflow_run), or manually.
+- `.github/workflows/morning-digest.yml:11` **TODO** — Check"]
+- `.github/workflows/nightly-todo-check.yml:1` **TODO** — Check
+- `.github/workflows/nightly-todo-check.yml:5` **TODO** — /FIXME markers, writes the festive
+- `.github/workflows/nightly-todo-check.yml:27` **TODO** — sweep
+- `.github/workflows/nightly-todo-check.yml:38` **TODO** — check"
+- `README.md:6` **TODO** — Check ──▶ 2. Morning Digest
+- `README.md:7` **TODO** — /FIXME/XXX/HACK          reads the report + git log,
 - `sample/app.py:6` **TODO** — replace the hardcoded port with an env var before deploy
 - `sample/app.py:12` **FIXME** — crashes when the config file is empty, guard the json parse
 - `sample/app.py:18` **XXX** — provider rate limit is 5 req/s, add backoff before bulk sends
