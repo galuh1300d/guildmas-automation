@@ -1,4 +1,4 @@
-# 🎅 Naughty-or-Nice TODO Check — 2026-12-30
+# 🎅 Naughty-or-Nice TODO Check — 2026-12-31
 
 <!-- naughty: 13 nice: 2 files: 5 -->
 Scanned **5** files · **13 naughty** · **2 nice**
