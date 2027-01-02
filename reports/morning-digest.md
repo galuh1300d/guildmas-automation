@@ -1,11 +1,11 @@
-# 🌅 Morning Digest — 2027-01-01
+# 🌅 Morning Digest — 2027-01-02
 
 Good morning, team! Last night's automation sweep finished: **13 naughty TODO(s)** still open, **2 nice** completed.
 
 **Today's game plan:** 🧹 Deep-clean day: grab the oldest naughty item and finish it.
 
 ## Recent commits
-- `9aead77 🎅 Nightly naughty-or-nice TODO check`
+- `8a80e28 🎅 Nightly naughty-or-nice TODO check`
 
 ## Auto-generated from
 - `reports/naughty-nice.md` (nightly TODO check, automation #1)
